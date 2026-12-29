@@ -1,0 +1,10 @@
+streamlit
+google-generativeai
+langchain
+langchain-community
+faiss-cpu
+pypdf
+python-docx
+sentence-transformers
+python-dotenv
+scikit-learn
